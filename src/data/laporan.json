@@ -1,5 +1,5 @@
 {
-  "dibuat": "2026-11-30T03:57:10.998Z",
+  "dibuat": "2026-12-07T03:59:58.052Z",
   "domain": "geelywins.com",
   "konten": {
     "tayang": 117,
@@ -11,103 +11,96 @@
     "status": "ok",
     "situs": "sc-domain:geelywins.com",
     "periode": {
-      "startDate": "2026-10-31",
-      "endDate": "2026-11-27"
+      "startDate": "2026-11-07",
+      "endDate": "2026-12-04"
     },
     "sekarang": {
-      "klik": 27,
-      "tayang": 1716,
-      "ctr": 1.6,
-      "posisi": 7.6
+      "klik": 16,
+      "tayang": 1311,
+      "ctr": 1.2,
+      "posisi": 7.5
     },
     "sebelumnya": {
-      "klik": 58,
-      "tayang": 1589,
-      "ctr": 3.7,
-      "posisi": 8.9
+      "klik": 68,
+      "tayang": 2179,
+      "ctr": 3.1,
+      "posisi": 8.6
     },
     "halaman_teratas": [
       {
-        "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/",
+        "halaman": "/artikel/jok-elektrik-6-arah-dan-interior-ivory-geely-ex2-max/",
         "klik": 3,
-        "tayang": 115,
+        "tayang": 20,
         "posisi": 5.8
       },
       {
-        "halaman": "/artikel/jok-elektrik-6-arah-dan-interior-ivory-geely-ex2-max/",
-        "klik": 3,
-        "tayang": 12,
-        "posisi": 4.8
+        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/",
+        "klik": 2,
+        "tayang": 141,
+        "posisi": 5.7
+      },
+      {
+        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/",
+        "klik": 1,
+        "tayang": 110,
+        "posisi": 5.8
       },
       {
         "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/",
-        "klik": 2,
-        "tayang": 144,
+        "klik": 1,
+        "tayang": 83,
         "posisi": 3.9
       },
       {
+        "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/",
+        "klik": 1,
+        "tayang": 76,
+        "posisi": 5.6
+      },
+      {
+        "halaman": "/artikel/keamanan-geely-ex5-airbag-isofix-dan-kontrol-stabilitas/",
+        "klik": 1,
+        "tayang": 36,
+        "posisi": 6.5
+      },
+      {
         "halaman": "/artikel/baterai-lfp-vs-nmc-bedanya-dan-mana-yang-cocok/",
-        "klik": 2,
-        "tayang": 31,
-        "posisi": 5.9
+        "klik": 1,
+        "tayang": 26,
+        "posisi": 6.8
+      },
+      {
+        "halaman": "/artikel/pengisian-daya-geely-ex5-ac-11-kw-dan-dc-100-kw/",
+        "klik": 1,
+        "tayang": 12,
+        "posisi": 3.7
       },
       {
         "halaman": "/lokasi/geely-bsd-city/",
-        "klik": 2,
-        "tayang": 17,
-        "posisi": 30.9
-      },
-      {
-        "halaman": "/artikel/geely-ex2-max-mudah-dikendarai-untuk-pemula-dan-wanita/",
-        "klik": 2,
+        "klik": 1,
         "tayang": 8,
-        "posisi": 4.1
+        "posisi": 25.8
       },
       {
-        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/",
+        "halaman": "/artikel/head-up-display-geely-ex5-13-8-inci-apa-manfaatnya/",
         "klik": 1,
-        "tayang": 138,
-        "posisi": 5.5
-      },
-      {
-        "halaman": "/artikel/spesifikasi-lengkap-geely-ex5-pro-dan-max/",
-        "klik": 1,
-        "tayang": 95,
-        "posisi": 6.1
-      },
-      {
-        "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/",
-        "klik": 1,
-        "tayang": 80,
-        "posisi": 6.6
-      },
-      {
-        "halaman": "/artikel/pengisian-cepat-dc-geely-ex2-max-30-80-persen-25-menit/",
-        "klik": 1,
-        "tayang": 76,
-        "posisi": 5.1
+        "tayang": 6,
+        "posisi": 3.7
       }
     ],
     "dekat": [
       {
+        "query": "adas geely ex2",
+        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/",
+        "posisi": 8.5,
+        "tayang": 15,
+        "klik": 1
+      },
+      {
         "query": "geely ex5 pro vs max",
         "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/",
-        "posisi": 14.3,
-        "tayang": 21,
-        "klik": 0
-      },
-      {
-        "query": "geely ex 5 pro vs max",
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/",
-        "posisi": 12.8,
-        "tayang": 15,
-        "klik": 0
-      },
-      {
-        "query": "kekurangan geely ex2 max",
-        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/",
-        "posisi": 8.8,
-        "tayang": 12,
+        "posisi": 17.2,
+        "tayang": 13,
         "klik": 0
       }
     ],
@@ -115,92 +108,64 @@
     "bersaing": [],
     "semua": [
       {
-        "query": "geely ex5 pro vs max",
-        "posisi": 13.8,
-        "tayang": 24,
+        "query": "gaw artinya",
+        "posisi": 4.7,
+        "tayang": 17,
         "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
-      },
-      {
-        "query": "geely ex2 vs ex5",
-        "posisi": 4.3,
-        "tayang": 22,
-        "klik": 0,
-        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
-      },
-      {
-        "query": "geely ex 5 pro vs max",
-        "posisi": 12.8,
-        "tayang": 15,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
+        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
       },
       {
         "query": "adas geely ex2",
-        "posisi": 7.9,
-        "tayang": 14,
-        "klik": 0,
+        "posisi": 8.5,
+        "tayang": 15,
+        "klik": 1,
         "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
       },
       {
-        "query": "perbedaan geely ex2 dan ex5",
-        "posisi": 4.8,
-        "tayang": 12,
+        "query": "geely ex2 vs ex5",
+        "posisi": 4.9,
+        "tayang": 14,
         "klik": 0,
         "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
+      },
+      {
+        "query": "geely ex5 pro vs max",
+        "posisi": 17.2,
+        "tayang": 13,
+        "klik": 0,
+        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
+      },
+      {
+        "query": "perbedaan geely ex2 dan ex5",
+        "posisi": 5,
+        "tayang": 9,
+        "klik": 0,
+        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
+      },
+      {
+        "query": "gjaw singkatan dari",
+        "posisi": 10.5,
+        "tayang": 8,
+        "klik": 0,
+        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
+      },
+      {
+        "query": "test drive geely",
+        "posisi": 51.8,
+        "tayang": 8,
+        "klik": 0,
+        "halaman": "/artikel/cara-test-drive-geely/"
       },
       {
         "query": "kekurangan geely ex2 max",
-        "posisi": 8.8,
-        "tayang": 12,
+        "posisi": 8.9,
+        "tayang": 7,
         "klik": 0,
         "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
-      },
-      {
-        "query": "review geely ex2 max",
-        "posisi": 3.5,
-        "tayang": 8,
-        "klik": 0,
-        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
-      },
-      {
-        "query": "geely ex5 max vs pro",
-        "posisi": 20.9,
-        "tayang": 8,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
         "query": "geely ex5 vs ex2",
-        "posisi": 2.6,
-        "tayang": 7,
-        "klik": 0,
-        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
-      },
-      {
-        "query": "beda geely ex2 dan ex5",
-        "posisi": 4.4,
-        "tayang": 7,
-        "klik": 0,
-        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
-      },
-      {
-        "query": "warna geely ex5 max",
-        "posisi": 10.6,
-        "tayang": 7,
-        "klik": 1,
-        "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/"
-      },
-      {
-        "query": "ex5 pro vs max",
-        "posisi": 17.6,
-        "tayang": 7,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
-      },
-      {
-        "query": "ex2 vs ex5",
-        "posisi": 4,
+        "posisi": 2.8,
         "tayang": 6,
         "klik": 0,
         "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
@@ -213,25 +178,18 @@
         "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
-        "query": "geely ex2 garansi baterai seumur hidup",
-        "posisi": 7.5,
+        "query": "geely ex 5 pro vs max",
+        "posisi": 18.3,
         "tayang": 6,
         "klik": 0,
-        "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/"
+        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
-        "query": "kelebihan dan kekurangan geely ex2",
-        "posisi": 9,
-        "tayang": 6,
+        "query": "warna geely ex5 max",
+        "posisi": 7,
+        "tayang": 5,
         "klik": 0,
-        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
-      },
-      {
-        "query": "gjaw singkatan dari",
-        "posisi": 10.7,
-        "tayang": 6,
-        "klik": 0,
-        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
+        "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/"
       },
       {
         "query": "warna geely ex5",
@@ -248,25 +206,46 @@
         "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
-        "query": "test drive geely",
-        "posisi": 72.4,
+        "query": "geely ex5 max vs pro",
+        "posisi": 26.8,
         "tayang": 5,
         "klik": 0,
-        "halaman": "/artikel/cara-test-drive-geely/"
+        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
-        "query": "geely ex2 vs geely ex5",
+        "query": "review geely ex2 max",
         "posisi": 3.8,
+        "tayang": 4,
+        "klik": 0,
+        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
+      },
+      {
+        "query": "beda geely ex2 dan ex5",
+        "posisi": 5.3,
         "tayang": 4,
         "klik": 0,
         "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
       },
       {
-        "query": "kekurangan geely ex2",
-        "posisi": 9.5,
+        "query": "geely ex2 garansi baterai seumur hidup",
+        "posisi": 7,
         "tayang": 4,
         "klik": 0,
-        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
+        "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/"
+      },
+      {
+        "query": "arti gaw",
+        "posisi": 3.7,
+        "tayang": 3,
+        "klik": 0,
+        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
+      },
+      {
+        "query": "geely ex2 vs geely ex5",
+        "posisi": 4,
+        "tayang": 3,
+        "klik": 0,
+        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
       },
       {
         "query": "baterai geely ex2 max",
@@ -274,13 +253,6 @@
         "tayang": 3,
         "klik": 0,
         "halaman": "/artikel/baterai-lfp-40-8-kwh-geely-ex2-max-aman-dan-tahan-lama/"
-      },
-      {
-        "query": "berat geely ex5",
-        "posisi": 7.7,
-        "tayang": 3,
-        "klik": 0,
-        "halaman": "/artikel/spesifikasi-lengkap-geely-ex5-pro-dan-max/"
       },
       {
         "query": "kelemahan geely ex2",
@@ -297,18 +269,11 @@
         "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/"
       },
       {
-        "query": "pajak geely ex2 max",
-        "posisi": 10.3,
+        "query": "ex5 pro vs max",
+        "posisi": 10.7,
         "tayang": 3,
         "klik": 0,
-        "halaman": "/artikel/pajak-dan-insentif-mobil-listrik-untuk-geely-ex2-max/"
-      },
-      {
-        "query": "pajak mobil listrik geely ex2",
-        "posisi": 11,
-        "tayang": 3,
-        "klik": 0,
-        "halaman": "/artikel/pajak-dan-insentif-mobil-listrik-untuk-geely-ex2-max/"
+        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
         "query": "geely bsd",
@@ -318,6 +283,13 @@
         "halaman": "/lokasi/"
       },
       {
+        "query": "gaw singkatan dari",
+        "posisi": 2.5,
+        "tayang": 2,
+        "klik": 0,
+        "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
+      },
+      {
         "query": "adas geely ex2 max",
         "posisi": 3,
         "tayang": 2,
@@ -325,11 +297,11 @@
         "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
       },
       {
-        "query": "pilihan warna geely ex5",
-        "posisi": 4.5,
+        "query": "ex2 vs ex5",
+        "posisi": 6,
         "tayang": 2,
         "klik": 0,
-        "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/"
+        "halaman": "/artikel/perbandingan-geely-ex2-vs-ex5-pilih-yang-mana/"
       },
       {
         "query": "fitur geely ex2 max",
@@ -339,6 +311,27 @@
         "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
       },
       {
+        "query": "avas geely ex2",
+        "posisi": 7.5,
+        "tayang": 2,
+        "klik": 0,
+        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
+      },
+      {
+        "query": "berat geely ex5",
+        "posisi": 8,
+        "tayang": 2,
+        "klik": 0,
+        "halaman": "/artikel/spesifikasi-lengkap-geely-ex5-pro-dan-max/"
+      },
+      {
+        "query": "kelebihan dan kekurangan geely ex2",
+        "posisi": 8.5,
+        "tayang": 2,
+        "klik": 0,
+        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
+      },
+      {
         "query": "singkatan gjaw",
         "posisi": 9,
         "tayang": 2,
@@ -346,32 +339,18 @@
         "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
       },
       {
+        "query": "kekurangan geely ex2",
+        "posisi": 10,
+        "tayang": 2,
+        "klik": 0,
+        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
+      },
+      {
         "query": "pajak tahunan geely ex2",
         "posisi": 10.5,
         "tayang": 2,
         "klik": 0,
         "halaman": "/artikel/pajak-dan-insentif-mobil-listrik-untuk-geely-ex2-max/"
-      },
-      {
-        "query": "ex5 max vs pro",
-        "posisi": 50.5,
-        "tayang": 2,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
-      },
-      {
-        "query": "difference between geely ex5 pro and max",
-        "posisi": 58.5,
-        "tayang": 2,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
-      },
-      {
-        "query": "dealer geely tangerang",
-        "posisi": 79.5,
-        "tayang": 2,
-        "klik": 0,
-        "halaman": "/lokasi/geely-bsd-city/"
       },
       {
         "query": "follow me home light geely",
@@ -400,6 +379,13 @@
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/kontrol-mobil-lewat-aplikasi-di-geely-ex2-max/"
+      },
+      {
+        "query": "kalau geely?",
+        "posisi": 2,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/baterai-lfp-vs-nmc-bedanya-dan-mana-yang-cocok/"
       },
       {
         "query": "bagaimana dengan geely",
@@ -451,32 +437,11 @@
         "halaman": "/artikel/baterai-lfp-vs-nmc-bedanya-dan-mana-yang-cocok/"
       },
       {
-        "query": "moment delivery",
-        "posisi": 4,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/delivery/"
-      },
-      {
         "query": "velgnya",
         "posisi": 4,
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/spesifikasi-lengkap-geely-ex5-pro-dan-max/"
-      },
-      {
-        "query": "berat ex5",
-        "posisi": 5,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/spesifikasi-lengkap-geely-ex5-pro-dan-max/"
-      },
-      {
-        "query": "full time",
-        "posisi": 5,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/lp/mobil-listrik-taksi-online/"
       },
       {
         "query": "geely ex2 max",
@@ -486,11 +451,32 @@
         "halaman": "/lp/mobil-listrik-pertama/"
       },
       {
-        "query": "kalo kamera",
+        "query": "pilihan warna geely ex5",
+        "posisi": 5,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/"
+      },
+      {
+        "query": "bagasi berapa",
         "posisi": 6,
         "tayang": 1,
         "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
+        "halaman": "/artikel/bagasi-geely-starray-em-i-528-liter-dan-akses-kabin-mudah/"
+      },
+      {
+        "query": "geely ex2 max adas",
+        "posisi": 6,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
+      },
+      {
+        "query": "iya",
+        "posisi": 6,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/cara-test-drive-geely/"
       },
       {
         "query": "warna",
@@ -521,13 +507,6 @@
         "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
       },
       {
-        "query": "avas geely ex2",
-        "posisi": 8,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
-      },
-      {
         "query": "aplikasi geely ex2",
         "posisi": 9,
         "tayang": 1,
@@ -549,6 +528,13 @@
         "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/"
       },
       {
+        "query": "geely starray vs ex5 dimensions",
+        "posisi": 10,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/geely-ex5-vs-starray-em-i-listrik-murni-atau-plug-in-hybrid/"
+      },
+      {
         "query": "jak geely starray hybryda wypada pod względem spalania?",
         "posisi": 10,
         "tayang": 1,
@@ -561,13 +547,6 @@
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/pajak-dan-insentif-mobil-listrik-untuk-geely-ex2-max/"
-      },
-      {
-        "query": "adas level 2",
-        "posisi": 11,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
       },
       {
         "query": "geely",
@@ -584,20 +563,6 @@
         "halaman": "/artikel/baterai-lfp-40-8-kwh-geely-ex2-max-aman-dan-tahan-lama/"
       },
       {
-        "query": "geely ex2 warranty",
-        "posisi": 11,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/garansi-baterai-dan-mobil-geely-ex2-max/"
-      },
-      {
-        "query": "geely ex5 pro vs max difference",
-        "posisi": 11,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
-      },
-      {
         "query": "geely ex5 warna",
         "posisi": 11,
         "tayang": 1,
@@ -605,11 +570,18 @@
         "halaman": "/artikel/warna-geely-ex5-pilihan-warna-pro-dan-max/"
       },
       {
-        "query": "pajak mobil geely ex2",
+        "query": "ukuran",
         "posisi": 11,
         "tayang": 1,
         "klik": 0,
-        "halaman": "/artikel/pajak-dan-insentif-mobil-listrik-untuk-geely-ex2-max/"
+        "halaman": "/artikel/geely-ex5-vs-starray-em-i-listrik-murni-atau-plug-in-hybrid/"
+      },
+      {
+        "query": "geely ex2 adas",
+        "posisi": 12,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/fitur-adas-geely-ex2-max-apa-saja-dan-cara-kerjanya/"
       },
       {
         "query": "geely ex5 frost grey",
@@ -621,13 +593,6 @@
       {
         "query": "geely ex2 max avaliação",
         "posisi": 18,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
-      },
-      {
-        "query": "apa aja kelebihannya",
-        "posisi": 19,
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/geely-ex2-max-review-lengkap-fitur-dan-kelebihan/"
@@ -652,6 +617,13 @@
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/gjaw-berganti-nama-jadi-gaw-apa-yang-berubah-untuk-pengunjung/"
+      },
+      {
+        "query": "difference between geely ex5 pro and max",
+        "posisi": 50,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/perbedaan-geely-ex5-pro-vs-max-mana-yang-worth-it/"
       },
       {
         "query": "geely tx5",
@@ -682,7 +654,7 @@
         "halaman": "/artikel/cara-mengisi-daya-mobil-listrik-di-rumah-dan-spklu/"
       },
       {
-        "query": "minimal listrik rumah untuk mobil listrik",
+        "query": "instalasi charger mobil listrik",
         "posisi": 72,
         "tayang": 1,
         "klik": 0,
@@ -703,15 +675,8 @@
         "halaman": "/model/geely-ex5/"
       },
       {
-        "query": "cara charge mobil listrik di rumah",
-        "posisi": 90,
-        "tayang": 1,
-        "klik": 0,
-        "halaman": "/artikel/pasang-charger-mobil-listrik-di-rumah-daya-pln-dan-instalasi/"
-      },
-      {
-        "query": "cara charger mobil listrik di rumah",
-        "posisi": 91,
+        "query": "pasang charger mobil listrik di rumah",
+        "posisi": 94,
         "tayang": 1,
         "klik": 0,
         "halaman": "/artikel/pasang-charger-mobil-listrik-di-rumah-daya-pln-dan-instalasi/"
@@ -729,6 +694,13 @@
         "tayang": 1,
         "klik": 0,
         "halaman": "/model/geely-ex5/"
+      },
+      {
+        "query": "baterai nmc",
+        "posisi": 96,
+        "tayang": 1,
+        "klik": 0,
+        "halaman": "/artikel/baterai-lfp-vs-nmc-bedanya-dan-mana-yang-cocok/"
       },
       {
         "query": "geely ex5 pro",
@@ -762,17 +734,11 @@
     "hasil": [
       {
         "url": "/",
-        "error": "Command failed: npx --yes lighthouse@12 https://geelywins.com/ --output=json --output-path=/tmp/lh-1796010984995.json --quiet --only-categories=performance,accessibility,best-practices,seo --chrome-flags=--headless=new --no-sandbox --disable-gpu\nnpm warn deprecated @opentelemetry/sdk-trace-base@1.30"
+        "error": "Command failed: npx --yes lighthouse@12 https://geelywins.com/ --output=json --output-path=/tmp/lh-1796615972126.json --quiet --only-categories=performance,accessibility,best-practices,seo --chrome-flags=--headless=new --no-sandbox --disable-gpu\nnpm warn deprecated @opentelemetry/sdk-trace-base@1.30"
       }
     ]
   },
   "riwayat_gsc": [
-    {
-      "tanggal": "2026-10-16",
-      "klik": 25,
-      "tayang": 194,
-      "posisi": 8.3
-    },
     {
       "tanggal": "2026-10-17",
       "klik": 29,
@@ -922,6 +888,12 @@
       "klik": 27,
       "tayang": 1716,
       "posisi": 7.6
+    },
+    {
+      "tanggal": "2026-12-07",
+      "klik": 16,
+      "tayang": 1311,
+      "posisi": 7.5
     }
   ]
 }

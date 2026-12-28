@@ -1,5 +1,5 @@
 {
-  "dibuat": "2026-12-21T01:49:12.647Z",
+  "dibuat": "2026-12-28T02:40:20.861Z",
   "domain": "geelywins.com",
   "konten": {
     "tayang": 117,
@@ -20,7 +20,7 @@
     "hasil": [
       {
         "url": "/",
-        "error": "Command failed: npx --yes lighthouse@12 https://geelywins.com/ --output=json --output-path=/tmp/lh-1797817723950.json --quiet --only-categories=performance,accessibility,best-practices,seo --chrome-flags=--headless=new --no-sandbox --disable-gpu\nnpm warn deprecated @opentelemetry/sdk-trace-base@1.30"
+        "error": "Command failed: npx --yes lighthouse@12 https://geelywins.com/ --output=json --output-path=/tmp/lh-1798425594047.json --quiet --only-categories=performance,accessibility,best-practices,seo --chrome-flags=--headless=new --no-sandbox --disable-gpu\nnpm warn deprecated @opentelemetry/sdk-trace-base@1.30"
       }
     ]
   },
